@@ -1,8 +1,8 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,100:1f6feb&height=200&section=header&text=Ghidraxx&fontSize=60&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=REVERSE%20ENGINEERING&descSize=20&descAlignY=58" width="100%" alt="header" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0a0a0a,100:e50914&height=200&section=header&text=Ghidraxx&fontSize=60&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=REVERSE%20ENGINEERING&descSize=20&descAlignY=58" width="100%" alt="header" />
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1200&color=1F6FEB&center=true&vCenter=true&width=520&lines=Reverse+Engineering;Binary+Analysis;Disassembly+%26+Decompilation;Debugging+%26+Memory+Research" alt="typing" />
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1200&color=E50914&center=true&vCenter=true&width=520&lines=Reverse+Engineering;Binary+Analysis;Disassembly+%26+Decompilation;Debugging+%26+Memory+Research" alt="typing" />
 
 </div>
 
@@ -17,12 +17,12 @@ focus  : REVERSE ENGINEERING
 
 <div align="center">
 
-![Ghidra](https://img.shields.io/badge/Ghidra-1f6feb?style=for-the-badge)
-![IDA](https://img.shields.io/badge/IDA-0d1117?style=for-the-badge)
-![x64dbg](https://img.shields.io/badge/x64dbg-0d1117?style=for-the-badge)
-![Frida](https://img.shields.io/badge/Frida-1f6feb?style=for-the-badge)
-![Cheat Engine](https://img.shields.io/badge/Cheat%20Engine-0d1117?style=for-the-badge)
-![Wireshark](https://img.shields.io/badge/Wireshark-1f6feb?style=for-the-badge)
+![Ghidra](https://img.shields.io/badge/Ghidra-e50914?style=for-the-badge&logoColor=white)
+![IDA](https://img.shields.io/badge/IDA-0a0a0a?style=for-the-badge&logoColor=white)
+![x64dbg](https://img.shields.io/badge/x64dbg-e50914?style=for-the-badge&logoColor=white)
+![Frida](https://img.shields.io/badge/Frida-0a0a0a?style=for-the-badge&logoColor=white)
+![Cheat Engine](https://img.shields.io/badge/Cheat%20Engine-e50914?style=for-the-badge&logoColor=white)
+![Wireshark](https://img.shields.io/badge/Wireshark-0a0a0a?style=for-the-badge&logoColor=white)
 
 </div>
 
@@ -30,11 +30,11 @@ focus  : REVERSE ENGINEERING
 
 <div align="center">
 
-<img height="170" src="https://github-readme-stats.vercel.app/api?username=ghidraxx&show_icons=true&theme=tokyonight&hide_border=true" alt="stats" />
-<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=ghidraxx&layout=compact&theme=tokyonight&hide_border=true" alt="languages" />
+<img height="170" src="https://github-readme-stats.vercel.app/api?username=ghidraxx&show_icons=true&hide_border=false&bg_color=0a0a0a&title_color=e50914&icon_color=e50914&text_color=ffffff&border_color=e50914" alt="stats" />
+<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=ghidraxx&layout=compact&bg_color=0a0a0a&title_color=e50914&text_color=ffffff&border_color=e50914" alt="languages" />
 
-<img src="https://komarev.com/ghpvc/?username=ghidraxx&label=Profile%20views&color=1f6feb&style=for-the-badge" alt="views" />
+<img src="https://komarev.com/ghpvc/?username=ghidraxx&label=Profile%20views&color=e50914&style=for-the-badge" alt="views" />
 
 </div>
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:1f6feb,100:0d1117&height=100&section=footer" width="100%" alt="footer" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:e50914,100:0a0a0a&height=100&section=footer" width="100%" alt="footer" />

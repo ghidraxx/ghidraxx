@@ -1,8 +1,8 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0a0a0a,100:e50914&height=200&section=header&text=Ghidraxx&fontSize=60&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=REVERSE%20ENGINEERING&descSize=20&descAlignY=58" width="100%" alt="header" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0a0a0a,100:e50914&height=200&section=header&text=Ghidraxx&fontSize=60&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=INGENIERO%20INVERSO%20TOTAL&descSize=20&descAlignY=58" width="100%" alt="header" />
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1200&color=E50914&center=true&vCenter=true&width=520&lines=Reverse+Engineering;Binary+Analysis;Disassembly+%26+Decompilation;Debugging+%26+Memory+Research" alt="typing" />
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1200&color=E50914&center=true&vCenter=true&width=620&lines=Ingenier%C3%ADa+inversa+de+aplicaciones;Ingenier%C3%ADa+inversa+de+software;Ingenier%C3%ADa+inversa+de+APIs;Si+existe%2C+lo+desarmo" alt="typing" />
 
 </div>
 
@@ -10,8 +10,16 @@
 
 ```text
 name   : Ghidraxx
-focus  : REVERSE ENGINEERING
+role   : Ingeniero inverso total
+focus  : aplicaciones / software / APIs / protocolos
 ```
+
+## Qué hago
+
+- **Aplicaciones**: análisis y modificación de apps móviles y de escritorio.
+- **Software**: binarios, formatos, lógica interna y protecciones.
+- **APIs**: reconstrucción de APIs privadas a partir del tráfico real.
+- **Protocolos**: captura y análisis de comunicaciones.
 
 ## Toolbox
 

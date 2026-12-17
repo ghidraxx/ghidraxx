@@ -32,6 +32,8 @@ focus  : REVERSE ENGINEERING
 
 <a href="https://whatsapp.com/channel/0029VbEl5mqBVJl8w6B41v2i"><img src="https://img.shields.io/badge/WhatsApp-Sigue%20el%20canal%20de%20DARK%20SOURCE-e50914?style=for-the-badge&logo=whatsapp&logoColor=white" alt="Canal de DARK SOURCE en WhatsApp" /></a>
 
+<a href="https://t.me/ghidraxxx"><img src="https://img.shields.io/badge/Telegram-%40ghidraxxx-0a0a0a?style=for-the-badge&logo=telegram&logoColor=e50914" alt="Telegram @ghidraxxx" /></a>
+
 </div>
 
 ## Stats
